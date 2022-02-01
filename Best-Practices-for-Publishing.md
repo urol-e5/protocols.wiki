@@ -12,4 +12,4 @@ When ready to submit the manuscript for peer review please consider open-access 
 
 For all products (ie papers, code repositories) please acknowledge our funding source. Here is an example:
 
-To better document, collaborate, share, promote and quantify manuscripts (and related products) please add information to this spreadsheet. We will use are own internal ID system for easy reference. 
+To better document, collaborate, share, promote and quantify manuscripts (and related products) please add information to [this spreadsheet](https://docs.google.com/spreadsheets/d/1LqzTvVUav81qi3A2gkLxcHBNl-g-RM6X2-I4L7MpitQ/edit?usp=sharing). We will use are own internal ID system for easy reference. 
