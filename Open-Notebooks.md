@@ -10,7 +10,7 @@ Several community members have considerable experience in this space and have co
 - [Ariana Huffmyer](https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/)
 - [Steven Roberts](https://sr320.github.io)
 
-Another option might be taking advantage a platform such as Wordpress that you might already be using for a web presence. However if you are starting from scratch GitHub is recommended and can be jazzed up as can be found [here](https://robertslab.github.io/sams-notebook/) and [here](https://shellytrigg.github.io/).
+Another option could be leveraging https://urol-e5.github.io or taking advantage a platform such as Wordpress that you might already be using for a web presence. However if you are starting from scratch GitHub is recommended and can be jazzed up as can be found [here](https://robertslab.github.io/sams-notebook/) and [here](https://shellytrigg.github.io/).
 
 See [Putnam Lab Wiki](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks) or [Roberts Lab Handbook](https://robertslab.github.io/resources/Lab-Notebooks/) for practical details on getting started (ie forking).
 
