@@ -14,5 +14,5 @@ Another option could be leveraging https://urol-e5.github.io or taking advantage
 
 See [Putnam Lab Wiki](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks) or [Roberts Lab Handbook](https://robertslab.github.io/resources/Lab-Notebooks/) for practical details on getting started (i.e., forking to generate your own notebook in your GitHub repository).
 
-Please add a url for your notebook in the spreadsheet below. 
+Please add a url for your notebook in [this spreadsheet](https://docs.google.com/spreadsheets/d/1yxQ0RsuOqeDkgclfgDTEQQmDtYqoOBfoN9Re4KrqONg/edit#gid=0). 
 
