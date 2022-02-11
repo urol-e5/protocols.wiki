@@ -1,4 +1,3 @@
-## Onboarding  
 
 1. Create a [GitHub account](https://github.com/). 
 2. Register for an [ORCiD](https://orcid.org/) to obtain a digital identifier for you as a researcher.  
