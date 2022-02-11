@@ -1,6 +1,3 @@
-[DMP](https://docs.google.com/document/d/1m6DKToqvSkafR1Tn9TGm9UJ_jWSiSnek0B1tSBuaaeQ/edit) submitted to NSF
-
-(pasting at bottom as starting point but will heavily edit to make more accessible.)
 
 1) General policies and guidelines for data management  
 2) Researcher checklist for data management and storage  
@@ -34,3 +31,5 @@ All Genomic data will be archive in NCBI within 1 months of acquisitions, and wi
 
 
 ---
+
+[DMP](https://docs.google.com/document/d/1m6DKToqvSkafR1Tn9TGm9UJ_jWSiSnek0B1tSBuaaeQ/edit) submitted to NSF
