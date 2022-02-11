@@ -14,3 +14,5 @@ For all products (i.e., papers, code repositories) please **acknowledge our fund
 *insert here*  
 
 To better document, collaborate, share, promote and quantify manuscripts (and related products) please add information to **[this spreadsheet](https://docs.google.com/spreadsheets/d/1LqzTvVUav81qi3A2gkLxcHBNl-g-RM6X2-I4L7MpitQ/edit?usp=sharing)**. We will use our own internal ID system for easy reference.  
+
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRjPc0tyb4LLOmMaBjTC1FUfDCgneWqS6ggo4MF0Saz5kcQpIXIMDOir3sM8cdgbKR6vV8EGQYNDIC7/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
