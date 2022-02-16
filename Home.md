@@ -8,4 +8,5 @@ Currently we have content on [Onboarding](https://github.com/urol-e5/protocols/w
 
 
 
-![image](https://user-images.githubusercontent.com/4442039/154330381-6c992da1-3f79-478f-96f6-808daee82d02.png)
+![giphy](https://user-images.githubusercontent.com/4442039/154330522-2df0097a-8beb-468e-a847-9205b663e8c4.gif)
+
