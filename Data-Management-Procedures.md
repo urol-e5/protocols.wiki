@@ -8,11 +8,15 @@ In order to comply with our funding agency mandates and better work in a collabo
 
 Here we will define data as
 
-- Field Data 
+- Physical Data 
 
-    - Experimental physical and biological data (e.g., temperature, pH, total alkalinity, water flow, and physiological measures and metadata) stored as jpg, csv, and text files.   
+    - Physical data (e.g., temperature, pH, total alkalinity, water flow, and physiological measures and metadata) stored as jpg, csv, and text files.   
 
-- Genomic Data 
+- Biological Data 
+    
+    - Biological data (e.g., temperature, pH, total alkalinity, water flow, and physiological measures and metadata) stored as jpg, csv, and text files. 
+
+- Molecular Data 
 
     - Amplicon, genome, methylome, and transcriptome data, mass spectrometry and histone post-translational modifications, stored as raw data and as assembled contigs and data tables.
 
