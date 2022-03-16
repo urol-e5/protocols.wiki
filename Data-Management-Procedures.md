@@ -10,11 +10,11 @@ Here we will define data as
 
 - Field Data 
 
-- Experimental physical and biological data (e.g., temperature, pH, total alkalinity, water flow, and physiological measures and metadata) stored as jpg, csv, and text files.   
+    - Experimental physical and biological data (e.g., temperature, pH, total alkalinity, water flow, and physiological measures and metadata) stored as jpg, csv, and text files.   
 
 - Genomic Data 
 
-- Amplicon, genome, methylome, and transcriptome data, mass spectrometry and histone post-translational modifications, stored as raw data and as assembled contigs and data tables.
+    - Amplicon, genome, methylome, and transcriptome data, mass spectrometry and histone post-translational modifications, stored as raw data and as assembled contigs and data tables.
 
 For all data we will keep track of for internal purposes using [this log](https://docs.google.com/spreadsheets/d/1oY_sg1EISWMqwDz3d5otKwoX5X7jsr6pT9zKotIOOo4/edit#gid=0)
 
